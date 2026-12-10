@@ -8,7 +8,7 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "antora": "^3.2.3",
     "pagefind": "^1.6.0",
     "serve": "^14.2.8",
